@@ -1,0 +1,248 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/test_fearless.py</file>
+  <line>135</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/test_fearless.py" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yoru'</description>
+  <highlighted_element>Yoru</highlighted_element>
+  <language>Python</language>
+  <offset>54</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>90</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'sraw'</description>
+  <highlighted_element>sraw</highlighted_element>
+  <language>Python</language>
+  <offset>19</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/examples/series_bo3.json</file>
+  <line>16</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/series_bo3.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'K'Sante'</description>
+  <highlighted_element>K'Sante</highlighted_element>
+  <language>JSON</language>
+  <offset>58</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/series_bo3.json</file>
+  <line>28</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/series_bo3.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Orianna'</description>
+  <highlighted_element>Orianna</highlighted_element>
+  <language>JSON</language>
+  <offset>55</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/series_bo3.json</file>
+  <line>30</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/series_bo3.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yoru'</description>
+  <highlighted_element>Yoru</highlighted_element>
+  <language>JSON</language>
+  <offset>56</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/series_bo3.json</file>
+  <line>33</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/series_bo3.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sejuani'</description>
+  <highlighted_element>Sejuani</highlighted_element>
+  <language>JSON</language>
+  <offset>58</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/series_bo3.json</file>
+  <line>35</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/series_bo3.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aphelios'</description>
+  <highlighted_element>Aphelios</highlighted_element>
+  <language>JSON</language>
+  <offset>58</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/series_bo3.json</file>
+  <line>37</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/series_bo3.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Renekton'</description>
+  <highlighted_element>Renekton</highlighted_element>
+  <language>JSON</language>
+  <offset>58</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/series_bo3.json</file>
+  <line>45</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/series_bo3.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hwei'</description>
+  <highlighted_element>Hwei</highlighted_element>
+  <language>JSON</language>
+  <offset>58</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>2</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'K'Sante'</description>
+  <highlighted_element>K'Sante</highlighted_element>
+  <language>JSON</language>
+  <offset>11</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>2</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Renekton'</description>
+  <highlighted_element>Renekton</highlighted_element>
+  <language>JSON</language>
+  <offset>22</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>2</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ornn'</description>
+  <highlighted_element>Ornn</highlighted_element>
+  <language>JSON</language>
+  <offset>49</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>3</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sejuani'</description>
+  <highlighted_element>Sejuani</highlighted_element>
+  <language>JSON</language>
+  <offset>20</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>3</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Maokai'</description>
+  <highlighted_element>Maokai</highlighted_element>
+  <language>JSON</language>
+  <offset>31</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>4</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Orianna'</description>
+  <highlighted_element>Orianna</highlighted_element>
+  <language>JSON</language>
+  <offset>19</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>4</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hwei'</description>
+  <highlighted_element>Hwei</highlighted_element>
+  <language>JSON</language>
+  <offset>30</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>4</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Syndra'</description>
+  <highlighted_element>Syndra</highlighted_element>
+  <language>JSON</language>
+  <offset>38</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>4</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ahri'</description>
+  <highlighted_element>Ahri</highlighted_element>
+  <language>JSON</language>
+  <offset>48</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>5</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aphelios'</description>
+  <highlighted_element>Aphelios</highlighted_element>
+  <language>JSON</language>
+  <offset>24</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>5</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kai'Sa'</description>
+  <highlighted_element>Kai'Sa</highlighted_element>
+  <language>JSON</language>
+  <offset>36</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>6</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Milio'</description>
+  <highlighted_element>Milio</highlighted_element>
+  <language>JSON</language>
+  <offset>44</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/examples/roles.json</file>
+  <line>6</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/examples/roles.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rell'</description>
+  <highlighted_element>Rell</highlighted_element>
+  <language>JSON</language>
+  <offset>53</offset>
+  <length>4</length>
+</problem>
+</problems>
