@@ -1,0 +1,36 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/README.md</file>
+  <line>25</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/README.md" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>American English uses '-iz-' in suffixes</description>
+  <highlighted_element>Summarises</highlighted_element>
+  <language>Markdown</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/README.md</file>
+  <line>89</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/README.md" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>American English uses '-iz-' in suffixes</description>
+  <highlighted_element>normalisation</highlighted_element>
+  <language>Markdown</language>
+  <offset>5</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/README.md</file>
+  <line>91</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/README.md" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>Long sentences (42 words here) are harder to read, according to the research; consider splitting</description>
+  <highlighted_element>file.</highlighted_element>
+  <language>Markdown</language>
+  <offset>43</offset>
+  <length>5</length>
+</problem>
+</problems>
