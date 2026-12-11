@@ -14,7 +14,7 @@ import argparse
 import json
 import sys
 from dataclasses import dataclass, field
-from typing import Dict, Iterable, List, Optional, Sequence, Tuple
+from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 DEFAULT_POOL_SIZE = 170
 
@@ -167,7 +167,7 @@ def validate(series: Series) -> List[Finding]:
     return findings
 
 
-def remaining_pool(series: Series, before_game: int, roles: Optional[Dict[str, Sequence[str]]] = None) -> Dict[str, object]:
+def remaining_pool(series: Series, before_game: int, roles: Optional[Dict[str, Sequence[str]]] = None) -> Dict[str, Any]:
     used = global_bans(series, before_game)
     available = max(0, series.pool_size - len(used))
     out: Dict[str, object] = {
@@ -187,7 +187,7 @@ def remaining_pool(series: Series, before_game: int, roles: Optional[Dict[str, S
     return out
 
 
-def summary(series: Series, roles: Optional[Dict[str, Sequence[str]]] = None) -> Dict[str, object]:
+def summary(series: Series, roles: Optional[Dict[str, Sequence[str]]] = None) -> Dict[str, Any]:
     games = []
     for game in series.games:
         used = global_bans(series, game.index)
