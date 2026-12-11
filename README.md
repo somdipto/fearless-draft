@@ -104,6 +104,58 @@ It does not know champion roles unless you give it a role map, it does not
 predict picks, and it does not talk to Riot's or GRID's APIs. It reads a log you
 already have and tells you what the log means.
 
+## Evidence you can check without cloning
+
+### Tests
+
+```
+$ python3 -m unittest test_fearless
+Ran 24 tests in 0.004s
+OK
+```
+
+### JetBrains PyCharm inspection
+
+The project was inspected with PyCharm 2025.3 (Community, free, no licence) using
+its bundled headless inspector:
+
+```sh
+bin/inspect.sh /path/to/fearless-draft jetbrains/inspection-profile.xml /tmp/inspect-out -v2
+```
+
+Profile: the nine Python inspections in `jetbrains/inspection-profile.xml`
+(unresolved references, type checker, unused imports, unused locals, shadowing
+builtins, PEP 8 naming, redundant parentheses, compatibility, argument list).
+
+Result on the current code, from `jetbrains/`:
+
+| Inspection | Problems |
+| --- | --- |
+| Unresolved references | 0 |
+| Type checker | 0 |
+| Unused imports | 0 |
+| Python compatibility | 54 |
+| Spelling | 22 |
+| Grazie prose style | 3 |
+
+The three zero rows are the ones that matter and they were not zero at first: the
+first pass found two unused imports and a cluster of type complaints from a
+`Dict[str, object]` annotation, all of which were fixed before this run. The
+compatibility count is an artifact of the headless run having no interpreter
+configured, so the inspector assumes Python 2.7 and objects to annotations and
+`f`-strings; it is not a defect list. Spelling is champion names (`Yoru`,
+`K'Sante`) and Grazie is prose style in comments.
+
+`jetbrains/inspection-summary.txt` records the command, the counts for every inspection including the zero rows, and what the remaining findings are. PyCharm writes an XML file only for inspections that found something, so `jetbrains/` holds those three plus the profile.
+
+### Demo video
+
+`demo/fearless-draft-demo.mp4` is the recording in the submission: the tests, the
+clean series, the violating series, the summary and the pool command, all from a
+real terminal session. `demo/record.py` records the session and `demo/render.py`
+renders it, so it can be reproduced.
+
+
 ## License
 
 MIT, see LICENSE.
