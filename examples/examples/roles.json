@@ -1,0 +1,7 @@
+{
+  "top": ["K'Sante", "Renekton", "Gnar", "Jax", "Ornn"],
+  "jungle": ["Vi", "Sejuani", "Maokai", "Lillia", "Xin Zhao"],
+  "mid": ["Azir", "Orianna", "Hwei", "Syndra", "Ahri"],
+  "marksman": ["Jinx", "Aphelios", "Kai'Sa", "Ashe", "Varus"],
+  "support": ["Rakan", "Nautilus", "Lulu", "Milio", "Rell"]
+}
