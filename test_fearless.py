@@ -4,7 +4,7 @@ import tempfile
 import unittest
 
 import fearless
-from fearless import DraftError, Series, Step, global_bans, remaining_pool, summary, validate
+from fearless import DraftError, Series, global_bans, remaining_pool, summary, validate
 
 
 def series(steps_by_game, sides=("Cloud9", "FlyQuest"), pool_size=170):
