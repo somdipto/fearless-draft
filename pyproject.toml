@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fearless-draft"
+version = "0.1.0"
+description = "Fearless-draft series tracker and validator for League of Legends coaching"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Dan Lab" }]
+keywords = ["league-of-legends", "esports", "draft", "coaching", "cli"]
+
+[project.scripts]
+fearless-draft = "fearless:main"
+
+[tool.setuptools]
+py-modules = ["fearless"]
