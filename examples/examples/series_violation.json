@@ -1,0 +1,20 @@
+{
+  "sides": ["Cloud9", "FlyQuest"],
+  "pool_size": 170,
+  "games": [
+    {
+      "winner": "Cloud9",
+      "steps": [
+        {"kind": "pick", "team": "Cloud9", "champion": "Jett", "role": "duelist"},
+        {"kind": "pick", "team": "FlyQuest", "champion": "Rakan", "role": "support"}
+      ]
+    },
+    {
+      "steps": [
+        {"kind": "ban", "team": "FlyQuest", "champion": "Jett"},
+        {"kind": "pick", "team": "FlyQuest", "champion": "Jett", "role": "duelist"},
+        {"kind": "pick", "team": "Cloud9", "champion": "Jett", "role": "duelist"}
+      ]
+    }
+  ]
+}
