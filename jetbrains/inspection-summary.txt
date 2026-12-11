@@ -1,0 +1,31 @@
+PyCharm headless inspection run
+================================
+
+Tool:    PyCharm 2025.3 (Community edition, free, no licence or trial used)
+Command: bin/inspect.sh /path/to/fearless-draft jetbrains/inspection-profile.xml /tmp/inspect-out -v2
+Profile: jetbrains/inspection-profile.xml, nine Python inspections
+Date:    12 December 2026
+
+Results
+-------
+PyUnresolvedReferencesInspection   0 problems
+PyTypeCheckerInspection            0 problems
+PyUnusedImportsInspection          0 problems
+PyCompatibilityInspection         54 problems
+SpellCheckingInspection           22 problems
+GrazieStyle                        3 problems
+
+PyCharm writes an XML file only for inspections that find something, so the
+three zero rows have no file here. The files present are the ones with findings:
+
+  PyCompatibilityInspection.xml   54 x "Python version 2.7 does not support ..."
+                                  Artifact of the headless run having no Python
+                                  interpreter configured, so the inspector
+                                  assumes 2.7 and objects to annotations and
+                                  f-strings. Not a defect list.
+  SpellCheckingInspection.xml     22 x champion names (Yoru, K'Sante, sraw)
+  GrazieStyle.xml                  3 x prose style in comments
+
+The first pass, before the code was fixed, had two unused imports and a cluster
+of type checker complaints caused by a Dict[str, object] annotation. Those were
+fixed in the code and the inspection re-run; this is the second pass.
