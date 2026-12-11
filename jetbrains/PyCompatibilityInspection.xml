@@ -1,0 +1,597 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>28</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: str</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>29</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: str</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>30</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: str</highlighted_element>
+  <language>Python</language>
+  <offset>12</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>31</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: Optional[str]</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>36</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>29</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>39</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>29</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>42</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>29</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>45</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>29</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>54</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: int</highlighted_element>
+  <language>Python</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>55</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: List[Step]</highlighted_element>
+  <language>Python</language>
+  <offset>9</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>56</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: Optional[str]</highlighted_element>
+  <language>Python</language>
+  <offset>10</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>57</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: Optional[str]</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>68</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: Tuple[str, str]</highlighted_element>
+  <language>Python</language>
+  <offset>9</offset>
+  <length>17</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>69</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: List[Game]</highlighted_element>
+  <language>Python</language>
+  <offset>9</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>70</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: int</highlighted_element>
+  <language>Python</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>82</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: List[Game]</highlighted_element>
+  <language>Python</language>
+  <offset>13</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>85</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>33</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>88</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>33</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>91</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>54</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>101</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: str</highlighted_element>
+  <language>Python</language>
+  <offset>12</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>102</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: str</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>103</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: str</highlighted_element>
+  <language>Python</language>
+  <offset>11</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>104</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: int</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>105</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: int</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>108</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>15</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>113</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: Dict[str, int]</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>121</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: List[Finding]</highlighted_element>
+  <language>Python</language>
+  <offset>12</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>124</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: Dict[str, Step]</highlighted_element>
+  <language>Python</language>
+  <offset>20</offset>
+  <length>17</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>130</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>20</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>136</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>20</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>144</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>20</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>150</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>20</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>158</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>20</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>164</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>16</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>173</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: Dict[str, object]</highlighted_element>
+  <language>Python</language>
+  <offset>7</offset>
+  <length>19</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>182</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: Dict[str, int]</highlighted_element>
+  <language>Python</language>
+  <offset>15</offset>
+  <length>16</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>227</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support variable annotations</description>
+  <highlighted_element>: Dict[str, List[str]]</highlighted_element>
+  <language>Python</language>
+  <offset>9</offset>
+  <length>22</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>230</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>29</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>240</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support this syntax</description>
+  <highlighted_element>raise DraftError(f&quot;{path}: invalid JSON ({exc})&quot;) from exc</highlighted_element>
+  <language>Python</language>
+  <offset>12</offset>
+  <length>58</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>240</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>29</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>256</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>14</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>268</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>10</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>270</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>14</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>270</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>42</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>272</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>18</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>273</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>18</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>275</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>18</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>277</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>10</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>279</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>14</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>282</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>14</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>283</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>14</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>294</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>10</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>299</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>18</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/fearless.py</file>
+  <line>333</line>
+  <module>cloud9-draft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/fearless.py" />
+  <problem_class id="PyCompatibilityInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Code is incompatible with specific Python versions</problem_class>
+  <description>Python version 2.7 does not support a 'F' prefix</description>
+  <highlighted_element>f</highlighted_element>
+  <language>Python</language>
+  <offset>14</offset>
+  <length>1</length>
+</problem>
+</problems>
